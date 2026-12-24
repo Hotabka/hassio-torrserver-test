@@ -1,10 +1,10 @@
 ---
-name: TorrServer
-slug: torrserver
+name: TorrServer Test
+slug: torrserver_test
 description: TorrServer for home assistant
-image: ghcr.io/aatrubilin/hassio-torrserver/{arch}
+image: ghcr.io/hotabka/hassio-torrserver-test/{arch}
 version: 2.0.6-MatriX.152
-url: https://github.com/aatrubilin/hassio-torrserver
+url: https://github.com/Hotabka/hassio-torrserver-test
 init: false
 auth_api: true
 arch:
@@ -13,7 +13,7 @@ arch:
 map:
   - addon_config:rw
 options:
-  port: 8090
+  port: 8092
   httpauth: false
   logins:
     - username: homeassistant
@@ -43,8 +43,8 @@ schema:
   proxyurl: "str?"
   weblog: bool
 ingress: true
-ingress_port: 8090
+ingress_port: 8092
 host_network: true
-watchdog: "http://[HOST]:[PORT:8090]/echo"
+watchdog: "http://[HOST]:[PORT:8092]/echo"
 startup: system
 panel_icon: mdi:movie

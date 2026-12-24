@@ -11,7 +11,7 @@ on:
     types: [published]
   push:
     branches:
-      - dev
+      - master
 jobs:
   prepare:
     runs-on: ubuntu-latest

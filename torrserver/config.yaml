@@ -3,7 +3,7 @@ name: TorrServer Test
 slug: torrserver_test
 description: TorrServer for home assistant
 image: ghcr.io/hotabka/hassio-torrserver-test/{arch}
-version: 2.0.6-MatriX.152
+version: 2.0.7-MatriX.152
 url: https://github.com/Hotabka/hassio-torrserver-test
 init: false
 auth_api: true
@@ -44,7 +44,9 @@ schema:
   weblog: bool
 ingress: true
 ingress_port: 8092
-host_network: true
+host_network: false
+ports:
+  8092/tcp: 8092
 watchdog: "http://[HOST]:[PORT:8092]/echo"
 startup: system
 panel_icon: mdi:movie

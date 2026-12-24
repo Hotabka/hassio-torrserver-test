@@ -38,7 +38,7 @@ echo "  Removing old source code directory..."
 rm -rf "${SRC_DIR}"
 
 echo "  Cloning TorrServer repository (version ${VERSION_TS})..."
-git clone --depth 1 --branch "${VERSION_TS}" https://github.com/YouROK/TorrServer.git "${SRC_DIR}"
+git clone --depth 1 --branch "${VERSION_TS}" https://github.com/Zr0nka/TorrServer-unblock-bylampa.git "${SRC_DIR}"
 
 echo "  Copying custom files..."
 cp -r "${BUILD_DIR}/customize/"* "${SRC_DIR}/"

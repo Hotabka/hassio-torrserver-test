@@ -49,7 +49,7 @@ jobs:
         run: |
           rm -rf src
           echo "Clone TorrServer-${{ steps.prep.outputs.VERSION_TS }}"
-          git clone --depth 1 --branch ${{ steps.prep.outputs.VERSION_TS }} https://github.com/YouROK/TorrServer.git src
+          git clone --depth 1 --branch ${{ steps.prep.outputs.VERSION_TS }} https://github.com/Zr0nka/TorrServer-unblock-bylampa.git src
           cp -r ./customize/* ./src/
 
       - name: 💾 Upload artifact
